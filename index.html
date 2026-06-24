@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="calculator-container">
+        <!-- Display screen -->
+        <div class="calculator-screen">
+            <div id="expression-display" class="expression"></div>
+            <div id="result-display" class="result">0</div>
+        </div>
+
+        <!-- Buttons Layout using CSS Grid -->
+        <div class="calculator-buttons">
+            <button class="btn btn-action" id="clear" data-action="clear">C</button>
+            <button class="btn btn-action" id="backspace" data-action="backspace">⌫</button>
+            <button class="btn btn-operator" data-operator="÷">÷</button>
+            <button class="btn btn-operator" data-operator="×">×</button>
+
+            <button class="btn btn-number" data-number="7">7</button>
+            <button class="btn btn-number" data-number="8">8</button>
+            <button class="btn btn-number" data-number="9">9</button>
+            <button class="btn btn-operator" data-operator="−">−</button>
+
+            <button class="btn btn-number" data-number="4">4</button>
+            <button class="btn btn-number" data-number="5">5</button>
+            <button class="btn btn-number" data-number="6">6</button>
+            <button class="btn btn-operator" data-operator="+">+</button>
+
+            <button class="btn btn-number" data-number="1">1</button>
+            <button class="btn btn-number" data-number="2">2</button>
+            <button class="btn btn-number" data-number="3">3</button>
+            <button class="btn btn-equals" id="equals" data-action="equals">=</button>
+
+            <button class="btn btn-number zero-btn" data-number="0">0</button>
+            <button class="btn btn-number" data-number=".">.</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
